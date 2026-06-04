@@ -1,0 +1,95 @@
+============================================================
+KARNATAKA PUBLIC SERVICE COMMISSION (KPSC)
+AGRICULTURAL OFFICER (AO) MOCK PAPER 2: AGRICULTURE (STREAM A)
+============================================================
+Paper: Paper 2 (Agriculture Specific - B.Sc. Agriculture Annexure 1)
+Duration: 120 Minutes
+Max Marks: 300 Marks
+Rules: +3.00 for Correct Answer, -0.75 (1/4th penalty) for Wrong Answer
+============================================================
+
+QUESTIONS & OPTIONS:
+
+Q1. What is the typical seed replacement rate (SRR) for hybrid crops compared to self-pollinated varieties?
+   A) 100% replacement every year
+   B) 25% replacement every year
+   C) SRR is identical
+   D) SRR is zero
+   Correct Answer: A) 100% replacement every year
+   Explanation: Hybrids exhibit heterosis which breaks down in subsequent F2 generations. Thus, hybrid seeds must be replaced 100% every single season.
+
+Q2. Which class of seed is produced directly under the supervision of the plant breeder and carries a golden-yellow tag?
+   A) Foundation Seed
+   B) Breeder Seed
+   C) Certified Seed
+   D) Nucleus Seed
+   Correct Answer: B) Breeder Seed
+   Explanation: Breeder Seed is produced by the originating plant breeder and carries a golden-yellow certificate tag. Foundation seed has a white tag; Certified seed has a blue tag.
+
+Q3. Which silkworm species is native to India and is reared primarily in the forests of Jharkhand and Karnataka?
+   A) Bombyx mori
+   B) Antheraea mylitta (Tasar silkworm)
+   C) Philosamia ricini
+   D) Antheraea assamensis
+   Correct Answer: B) Antheraea mylitta (Tasar silkworm)
+   Explanation: Antheraea mylitta produces Tasar silk, widely gathered as wild silk in Indian forests. Bombyx mori is the highly domesticated mulberry silkworm.
+
+Q4. Which plant hormone is commonly referred to as the 'stress hormone' because it triggers stomatal closure?
+   A) Auxin
+   B) Gibberellic Acid
+   C) Abscisic Acid (ABA)
+   D) Ethylene
+   Correct Answer: C) Abscisic Acid (ABA)
+   Explanation: Abscisic Acid (ABA) is synthesized during water deficits and triggers the active efflux of potassium, leading to immediate stomatal closure to prevent transpiration.
+
+Q5. Which statistical design is best suited when the experimental field has a single direction gradient of fertility?
+   A) Completely Randomized Design (CRD)
+   B) Randomized Block Design (RBD)
+   C) Latin Square Design (LSD)
+   D) Factorial Design
+   Correct Answer: B) Randomized Block Design (RBD)
+   Explanation: Randomized Block Design (RBD) handles a one-way gradient by forming blocks perpendicular to the fertility gradient. LSD handles two-way soil gradients.
+
+Q6. What is the critical physiological stage in a Wheat crop where irrigation must not be delayed?
+   A) Crown Root Initiation (CRI)
+   B) Tillering Stage
+   C) Jointing Stage
+   D) Milking Stage
+   Correct Answer: A) Crown Root Initiation (CRI)
+   Explanation: The CRI stage (around 21 days after sowing) is the most critical stage for irrigation in wheat. Water stress at this stage severely restricts crown root development and tillering.
+
+Q7. Which plant nutrient is involved in energy storage and transfer, often called the 'energy currency' of cells?
+   A) Phosphorus
+   B) Nitrogen
+   C) Potassium
+   D) Calcium
+   Correct Answer: A) Phosphorus
+   Explanation: Phosphorus is a core component of ATP (Adenosine Triphosphate), which drives energy transfer processes within plant cells.
+
+Q8. Which clay mineral order is highly dominant in the swelling and shrinking black soils (black cotton soils)?
+   A) Montmorillonite
+   B) Kaolinite
+   C) Illite
+   D) Vermiculite
+   Correct Answer: A) Montmorillonite
+   Explanation: Montmorillonite is a 2:1 expanding-type clay mineral that swells tremendously upon hydration and contracts significantly when dry, causing deep fissures.
+
+Q9. Nitrogen loss in flooded lowland paddy soils predominantly takes place through which pathway?
+   A) Denitrification
+   B) Volatilization
+   C) Leaching
+   D) Runoff
+   Correct Answer: A) Denitrification
+   Explanation: In flooded rice fields, nitrates wash into anaerobic zones where denitrifying bacteria convert them into gaseous Nitrogen (N2 or N2O) which escapes into the atmosphere.
+
+Q10. Which instrument is standardly used by crop physiologists to measure the rate of transpiration in plants?
+    A) Potometer
+    B) Auxanometer
+    C) Tensiometer
+    D) Lysimeter
+    Correct Answer: A) Potometer
+    Explanation: A potometer (e.g. Ganong's Potometer) measures the rate of water absorption, which is nearly equal to the transpiration rate in a cut shoot.
+
+============================================================
+END OF QUESTION SHEET
+============================================================

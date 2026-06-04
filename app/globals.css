@@ -1,26 +1,110 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:is(.dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Premium Nature Light Theme Variables */
+  --background: #f3f8f5;
+  --foreground: #1e293b;
+  --primary: #059669;
+  --primary-hover: #047857;
+  --secondary: #d97706;
+  --accent: #10b981;
+  --card: rgba(255, 255, 255, 0.85);
+  --border: rgba(5, 150, 105, 0.15);
+  --sidebar: #ffffff;
+  --text-muted: #64748b;
+  --shadow: rgba(0, 0, 0, 0.05);
+  --shadow-hover: rgba(5, 150, 105, 0.15);
+  --glow: rgba(16, 185, 129, 0.25);
+}
+
+/* Enable manual dark mode toggle using body/html class '.dark' */
+.dark {
+  /* Premium Nature Dark Theme Variables */
+  --background: #020804;
+  --foreground: #f8fafc;
+  --primary: #10b981;
+  --primary-hover: #34d399;
+  --secondary: #f59e0b;
+  --accent: #059669;
+  --card: rgba(15, 23, 18, 0.7);
+  --border: rgba(255, 255, 255, 0.08);
+  --sidebar: #050f08;
+  --text-muted: #94a3b8;
+  --shadow: rgba(0, 0, 0, 0.4);
+  --shadow-hover: rgba(16, 185, 129, 0.25);
+  --glow: rgba(16, 185, 129, 0.35);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
+              color 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
+              border-color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* High-End Glassmorphism Utilities */
+.glass-panel {
+  background: var(--card);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 32px 0 var(--shadow);
+}
+
+.text-gradient-nature {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Premium Card hover effects */
+.trend-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.trend-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary);
+  box-shadow: 0 12px 40px -10px var(--shadow-hover);
+}
+
+/* Custom glowing rings for active dashboard features */
+.active-glow {
+  box-shadow: 0 0 15px 2px var(--glow);
+}
+
+/* Sleek minimalist scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
 }

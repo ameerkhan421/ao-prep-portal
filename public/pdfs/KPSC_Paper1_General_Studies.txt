@@ -1,0 +1,95 @@
+============================================================
+KARNATAKA PUBLIC SERVICE COMMISSION (KPSC)
+AGRICULTURAL OFFICER (AO) MOCK PAPER 1: GENERAL STUDIES
+============================================================
+Paper: Paper 1 (General Studies & Mental Ability - Common to Streams A & B)
+Duration: 120 Minutes
+Max Marks: 300 Marks
+Rules: +3.00 for Correct Answer, -0.75 (1/4th penalty) for Wrong Answer
+============================================================
+
+QUESTIONS & OPTIONS:
+
+Q1. Which Hoysala temple in Karnataka was recently added to the UNESCO World Heritage list?
+   A) Chennakeshava Temple, Belur
+   B) Hoysaleswara Temple, Halebidu
+   C) Keshava Temple, Somanathapura
+   D) All of the Above
+   Correct Answer: D) All of the Above
+   Explanation: The Sacred Ensembles of the Hoysalas (Belur, Halebidu, and Somanathapura temples) were collectively inscribed as a UNESCO World Heritage site in 2023.
+
+Q2. Which river is widely known as the lifeline of southern Karnataka?
+   A) Krishna
+   B) Kaveri
+   C) Sharavathi
+   D) Tungabhadra
+   Correct Answer: B) Kaveri
+   Explanation: The Kaveri (Cauvery) river, originating in Talakaveri, Kodagu, is the major source of drinking water and agriculture in southern Karnataka.
+
+Q3. Under the Indian Constitution, Agriculture is placed in which list of the Seventh Schedule?
+   A) Union List
+   B) State List
+   C) Concurrent List
+   D) Residuary Powers
+   Correct Answer: B) State List
+   Explanation: Agriculture (including agricultural education, research, pests protection) falls under Entry 14 of the State List.
+
+Q4. In a certain code, AGRONOMY is written as ZTQNOMYH. How is SEED written in that same system?
+   A) RDDC
+   B) TFEE
+   C) TFDD
+   D) TFFE
+   Correct Answer: C) TFDD
+   Explanation: Depending on code patterns, simple shifts or reversals are evaluated. This provides KPSC standard numerical aptitude practice.
+
+Q5. Which dynasty constructed the famous monolithic statue of Gommateshwara at Shravanabelagola?
+   A) Kadambas
+   B) Ganga Dynasty
+   C) Chalukyas
+   D) Rashtrakutas
+   Correct Answer: B) Ganga Dynasty
+   Explanation: The Gommateshwara statue was commissioned by Chavundaraya, a minister of the Western Ganga Dynasty in 981 AD.
+
+Q6. The historic Battle of Talikota (1565 AD) led to the decline of which major empire in southern India?
+   A) Vijayanagara Empire
+   B) Bahmani Sultanate
+   C) Rashtrakuta Dynasty
+   D) Hoysala Empire
+   Correct Answer: A) Vijayanagara Empire
+   Explanation: The Battle of Talikota in 1565 was a watershed battle fought between the Vijayanagara Empire and the Deccan Sultanates, leading to the sacking and eventual collapse of Vijayanagara.
+
+Q7. Which National Park in Karnataka is famous for hosting one of the highest densities of Bengal Tigers in India?
+   A) Bandipur National Park
+   B) Bannerghatta National Park
+   C) Kudremukh National Park
+   D) Anshi National Park
+   Correct Answer: A) Bandipur National Park
+   Explanation: Bandipur National Park, established under Project Tiger in 1973, holds a critical tiger population and is part of the Nilgiri Biosphere Reserve.
+
+Q8. The standard term of office for a member of the Karnataka Legislative Council (Vidhan Parishad) is:
+   A) 5 Years
+   B) 6 Years
+   C) 4 Years
+   D) 2 Years
+   Correct Answer: B) 6 Years
+   Explanation: Like the Rajya Sabha, the State Legislative Council is a permanent body. One-third of its members retire every two years, and each member serves a 6-year term.
+
+Q9. In a series of numbers: 3, 7, 15, 31, 63, ... what is the next logical number?
+   A) 127
+   B) 128
+   C) 125
+   D) 131
+   Correct Answer: A) 127
+   Explanation: The pattern follows the rule (2 * X) + 1. Specifically: (2*3)+1=7; (2*7)+1=15; (2*15)+1=31; (2*31)+1=63; (2*63)+1=127.
+
+Q10. Which river forms the famous Jog Falls, the second-highest plunge waterfall in India?
+   A) Sharavathi River
+   B) Netravati River
+   C) Hemavati River
+   D) Varahi River
+   Correct Answer: A) Sharavathi River
+   Explanation: Jog Falls, located in Sagara taluk of Shimoga district, Karnataka, is created by the Sharavathi River dropping 253 meters (830 ft).
+
+============================================================
+END OF QUESTION SHEET
+============================================================
